@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kareemredanm20-source.github.io/kareem-reda-website/sitemap.xml
