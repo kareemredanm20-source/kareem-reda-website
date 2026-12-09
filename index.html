@@ -1,165 +1,291 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b12">
-  <title>Kareem Reda — Personal Digital Identity</title>
-  <meta name="description" content="The official personal website of Kareem Reda — professional experience, data, technology, production operations and creative work.">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Kareem Reda — Production Follow-up, Planning Coordination, Raw Fabric Warehouse Operations, Excel Reporting and ERP Systems.">
+  <meta name="author" content="Kareem Reda">
+  <meta property="og:title" content="Kareem Reda | Professional Portfolio">
+  <meta property="og:description" content="A practical professional profile focused on textile operations, production follow-up, inventory control and data-driven workflows.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kareem Reda — Personal Digital Identity">
-  <meta property="og:description" content="A personal portfolio connecting professional experience, technology, data and creativity.">
   <meta property="og:url" content="https://kareemredanm20-source.github.io/kareem-reda-website/">
-  <meta property="og:image" content="https://YOUR-DOMAIN.example/assets/og-cover.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="color-scheme" content="dark">
+  <title>Kareem Reda | Professional Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#080b12;--panel:#101622;--panel2:#121c2b;--line:rgba(180,199,230,.13);--text:#f4f7fc;--muted:#a3afc2;--blue:#6d9cff;--cyan:#76e2e5;--glow:rgba(74,128,255,.22);--max:1180px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 75% -10%,rgba(45,87,168,.22),transparent 35%),var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
-    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono,.eyebrow,.navlinks,.tag,.meta{font-family:"DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}.eyebrow{font-size:11px;color:var(--blue);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:24px;height:1px;background:var(--blue)}.muted{color:var(--muted)}
-    .nav{position:sticky;top:0;z-index:50;background:rgba(8,11,18,.76);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:19px}.brand span{color:var(--blue)}.navlinks{display:flex;gap:28px;font-size:10px;color:#bdc8d8}.navlinks a{transition:color .25s}.navlinks a:hover{color:white}.navtools{display:flex;align-items:center;gap:10px}.pillbtn{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--text);padding:10px 14px;border-radius:99px;font-size:11px;cursor:pointer;transition:.25s}.pillbtn:hover{border-color:rgba(109,156,255,.7);background:rgba(109,156,255,.1);transform:translateY(-2px)}.menu{display:none}
-    .hero{min-height:720px;display:grid;align-items:center;padding:92px 0 80px;position:relative}.heroGrid{display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center}.availability{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);padding:9px 13px;border-radius:99px;color:#c4d0e1;font-size:11px;margin-bottom:28px;background:rgba(255,255,255,.025)}.dot{width:7px;height:7px;border-radius:50%;background:#68e0b0;box-shadow:0 0 14px #68e0b0}.hero h1{font-size:clamp(66px,10vw,132px);line-height:.86;letter-spacing:-.095em;margin:0 0 28px;font-weight:800}.hero h1 .outline{color:transparent;-webkit-text-stroke:1px rgba(225,235,250,.58)}.hero h1 .blue{color:var(--blue)}.intro{max-width:590px;font-size:17px;line-height:1.85;color:#aebbd0}.heroActions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.primary{background:linear-gradient(120deg,#8ab0ff,#547fe0);color:#07101e;border:0;padding:14px 20px;border-radius:99px;font-size:12px;font-weight:800;box-shadow:0 12px 40px rgba(78,126,231,.22);transition:.25s}.primary:hover{transform:translateY(-3px);box-shadow:0 18px 48px rgba(78,126,231,.34)}.secondary{border:1px solid var(--line);padding:13px 19px;border-radius:99px;font-size:12px;color:#e0e7f2;transition:.25s}.secondary:hover{background:rgba(255,255,255,.06);transform:translateY(-3px)}
-    .orbital{height:440px;position:relative;display:grid;place-items:center}.orb{position:absolute;border:1px solid rgba(116,158,242,.2);border-radius:50%;animation:spin 28s linear infinite}.orb.one{width:360px;height:360px}.orb.two{width:270px;height:270px;animation-direction:reverse;animation-duration:22s}.orb.three{width:180px;height:180px;border-color:rgba(118,226,229,.22);animation-duration:18s}.orb:before{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 20px var(--blue);top:18%;left:12%}.orb.two:before{background:var(--cyan);box-shadow:0 0 18px var(--cyan);top:80%;left:78%}.core{width:140px;height:140px;border-radius:42px;display:grid;place-items:center;background:linear-gradient(145deg,#1d3155,#0c1423);border:1px solid rgba(140,180,255,.35);box-shadow:0 0 90px var(--glow),inset 0 1px rgba(255,255,255,.12);font-size:38px;font-weight:800;letter-spacing:-.1em;transform:rotate(-8deg)}.orbitLabel{position:absolute;font:10px "DM Mono";color:#8294b1;letter-spacing:.16em}.orbitLabel.top{top:25px;right:5px}.orbitLabel.bottom{bottom:24px;left:0}
-    .heroFoot{position:absolute;bottom:28px;left:0;right:0;display:flex;justify-content:space-between;color:#73819a;font:10px "DM Mono";text-transform:uppercase;letter-spacing:.13em}.scroll{display:flex;gap:10px;align-items:center}.scroll:before{content:"";height:1px;width:30px;background:var(--blue)}
-    section{padding:110px 0}.sectionHead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.sectionHead h2{font-size:clamp(36px,5vw,62px);letter-spacing:-.075em;line-height:1;margin:14px 0 0}.sectionHead p{max-width:390px;color:var(--muted);line-height:1.8;font-size:13px;margin:0}
-    .bento{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:240px 220px;gap:14px}.tile{position:relative;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(19,29,45,.92),rgba(12,17,27,.92));padding:25px;overflow:hidden;transition:transform .35s,border-color .35s,background .35s}.tile:hover{transform:translateY(-5px);border-color:rgba(109,156,255,.42);background:linear-gradient(145deg,rgba(26,42,67,.96),rgba(12,17,27,.96))}.tile.large{grid-row:span 2}.tile.wide{grid-column:span 2}.tileNum{font:10px "DM Mono";color:#7f91ac}.tile h3{font-size:25px;letter-spacing:-.06em;margin:24px 0 9px}.tile p{font-size:12px;line-height:1.8;color:var(--muted);max-width:330px}.tileIcon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:rgba(109,156,255,.1);border:1px solid rgba(109,156,255,.18);color:#9dbbff;font-size:19px}.tile .bigword{font-size:clamp(35px,5vw,58px);font-weight:800;letter-spacing:-.09em;line-height:.95;margin-top:30px}.tile .bigword span{color:var(--blue)}.tile .corner{position:absolute;right:22px;bottom:18px;font:10px "DM Mono";color:#7d8da5}
-    .aboutGrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}.portrait{min-height:430px;border-radius:26px;border:1px solid var(--line);background:radial-gradient(circle at 50% 35%,rgba(92,137,224,.28),transparent 38%),linear-gradient(145deg,#17253b,#0b111c);display:grid;place-items:center;position:relative;overflow:hidden}.portrait:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.09);border-radius:18px}.portraitMark{font-size:84px;letter-spacing:-.12em;font-weight:800;color:rgba(230,239,255,.88)}.portraitHint{position:absolute;bottom:34px;z-index:1;font:9px "DM Mono";letter-spacing:.14em;color:#9aaac4}.aboutText h3{font-size:clamp(30px,4vw,48px);line-height:1.1;letter-spacing:-.07em;margin:16px 0 22px}.aboutText>p{color:var(--muted);font-size:14px;line-height:2}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}.fact{padding:17px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}.fact b{display:block;font-size:12px;margin-bottom:7px}.fact span{font-size:11px;color:var(--muted)}
-    .timeline{border-top:1px solid var(--line)}.job{display:grid;grid-template-columns:190px 1fr 150px;gap:30px;padding:32px 0;border-bottom:1px solid var(--line);align-items:start}.jobDate{font:10px "DM Mono";color:#8b9bb4;padding-top:7px}.job h3{font-size:22px;letter-spacing:-.05em;margin:0 0 7px}.job .company{font-size:12px;color:var(--blue);margin-bottom:14px}.job p{font-size:12px;line-height:1.9;color:var(--muted);max-width:620px;margin:0}.jobTag{justify-self:end;border:1px solid var(--line);border-radius:99px;padding:8px 11px;font:9px "DM Mono";color:#9eacc2}
-    .skillGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(255,255,255,.025);min-height:125px;transition:.3s}.skill:hover{background:rgba(109,156,255,.07);transform:translateY(-4px);border-color:rgba(109,156,255,.35)}.skill small{font:9px "DM Mono";color:var(--blue)}.skill h3{font-size:15px;margin:17px 0 0;letter-spacing:-.03em}
-    .statement{padding:72px;border-radius:28px;border:1px solid rgba(109,156,255,.22);background:radial-gradient(ellipse at 90% 10%,rgba(74,119,220,.2),transparent 45%),linear-gradient(135deg,#111c2d,#0b111c);position:relative;overflow:hidden}.statement:after{content:"“";position:absolute;right:45px;top:-75px;font-size:300px;line-height:1;color:rgba(120,160,240,.07);font-family:Georgia}.statement h2{font-size:clamp(30px,5vw,58px);letter-spacing:-.075em;line-height:1.12;max-width:850px;margin:20px 0}.statement p{font:10px "DM Mono";color:#9aaac4;letter-spacing:.12em;text-transform:uppercase}
-    .contactGrid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.contactGrid h2{font-size:clamp(40px,6vw,72px);letter-spacing:-.09em;line-height:.95;margin:16px 0 24px}.contactGrid p{color:var(--muted);line-height:1.9;font-size:13px;max-width:420px}.contactLinks{display:grid;gap:10px}.contactLink{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025);font-size:12px;transition:.25s}.contactLink:hover{border-color:rgba(109,156,255,.5);transform:translateX(4px)}.contactLink span:last-child{color:var(--blue);font-size:18px}
-    footer{padding:28px 0;border-top:1px solid var(--line);color:#74839b;font:9px "DM Mono";letter-spacing:.1em;text-transform:uppercase}.footerin{display:flex;justify-content:space-between;gap:20px}
-    .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay1{transition-delay:.1s}.delay2{transition-delay:.2s}.delay3{transition-delay:.3s}.pointerGlow{position:fixed;width:380px;height:380px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(63,112,215,.08),transparent 68%);transform:translate(-50%,-50%);z-index:-1}
-    [dir="rtl"] body{font-family:Cairo,Arial,sans-serif}[dir="rtl"] .eyebrow{letter-spacing:0}[dir="rtl"] .jobTag{justify-self:start}[dir="rtl"] .contactLink:hover{transform:translateX(-4px)}[dir="rtl"] .hero h1{letter-spacing:-.06em}[dir="rtl"] .navlinks{letter-spacing:0}
-    @keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-12px)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-    @media(max-width:900px){.heroGrid{grid-template-columns:1fr .65fr;gap:15px}.orbital{transform:scale(.8)}.bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}.tile.large{grid-row:auto;min-height:230px}.tile.wide{grid-column:span 2}.aboutGrid{gap:35px}.skillGrid{grid-template-columns:repeat(2,1fr)}.job{grid-template-columns:130px 1fr}.jobTag{grid-column:2;justify-self:start}.statement{padding:48px}}
-    @media(max-width:650px){.wrap{width:min(100% - 32px,var(--max))}.navin{height:66px}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:22px 24px;background:#0c121e;border-bottom:1px solid var(--line);flex-direction:column;gap:20px}.navlinks.open{display:flex}.menu{display:inline-flex}.hero{padding:65px 0 85px;min-height:auto}.heroGrid{grid-template-columns:1fr}.hero h1{font-size:clamp(65px,18vw,100px)}.intro{font-size:14px}.orbital{height:270px;transform:scale(.72);margin-top:-5px}.heroFoot{bottom:22px;font-size:8px}.heroFoot .right{display:none}section{padding:78px 0}.sectionHead{display:block}.sectionHead p{margin-top:20px}.bento{grid-template-columns:1fr 1fr;gap:9px}.tile{padding:18px;min-height:190px;border-radius:17px}.tile.large{grid-column:span 2;min-height:210px}.tile.wide{grid-column:span 2}.tile h3{font-size:20px}.tile p{font-size:11px}.aboutGrid{grid-template-columns:1fr;gap:25px}.portrait{min-height:290px}.portraitMark{font-size:70px}.facts{gap:8px}.fact{padding:14px}.job{grid-template-columns:1fr;gap:10px;padding:25px 0}.jobTag{grid-column:1}.jobDate{padding:0}.skillGrid{gap:9px}.skill{min-height:110px;padding:15px}.statement{padding:30px 23px;border-radius:20px}.statement:after{right:10px;font-size:200px}.contactGrid{grid-template-columns:1fr;gap:28px}.footerin{flex-direction:column}.navtools .pillbtn{padding:9px 11px}}
+    :root{--bg:#10110f;--panel:#171916;--panel2:#1d201b;--text:#f2f0e9;--muted:#a6a89f;--line:rgba(255,255,255,.1);--accent:#c8f169;--accent2:#d9f59b;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#fff 0.55px,transparent .55px);background-size:7px 7px;mask-image:linear-gradient(to bottom,black,transparent 75%);z-index:-1}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(16,17,15,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:800 20px Manrope,sans-serif;letter-spacing:-1px}.brand span{color:var(--accent)}
+    .nav-links{display:flex;gap:28px;align-items:center;color:var(--muted);font-size:13px}
+    .nav-links a:hover{color:var(--accent)}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+    .lang,.menu-btn{border:1px solid var(--line);background:transparent;color:var(--text);border-radius:999px;padding:9px 14px;cursor:pointer;font-size:12px}
+    .menu-btn{display:none}
+    .hero{padding:112px 0 96px;position:relative}
+    .hero:after{content:"";position:absolute;width:460px;height:460px;right:-100px;top:30px;border-radius:50%;background:radial-gradient(circle,rgba(200,241,105,.12),transparent 68%);pointer-events:none}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:26px;height:1px;background:var(--accent)}
+    h1{font:800 clamp(54px,9vw,104px)/.99 Manrope,sans-serif;letter-spacing:-6px;max-width:900px;margin:27px 0}
+    h1 em{font-style:normal;color:var(--accent)}
+    .hero-copy{max-width:660px;color:var(--muted);font-size:17px}
+    .hero-bottom{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:36px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:5px;font-size:13px;font-weight:700;transition:.25s}
+    .btn-primary{background:var(--accent);color:#171a11}.btn-primary:hover{background:var(--accent2);transform:translateY(-3px)}
+    .btn-ghost{border:1px solid var(--line);color:var(--text)}.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+    .hero-meta{margin-top:68px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:55px;flex-wrap:wrap}
+    .meta-label{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:5px}.meta-value{font-size:13px;font-weight:600}
+    section{padding:92px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:42px}
+    .section-index{color:var(--accent);font-size:11px;letter-spacing:2px;font-weight:700}
+    h2{font:800 clamp(34px,5vw,54px)/1.1 Manrope,sans-serif;letter-spacing:-2.5px;margin-top:12px}
+    .section-intro{max-width:390px;color:var(--muted);font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px}
+    .about-text{font-size:19px;line-height:1.8;color:#d7d8d1}.about-text strong{color:var(--accent);font-weight:600}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact{padding:20px;background:var(--panel);border:1px solid var(--line);min-height:112px}
+    .fact small{color:var(--muted);display:block;font-size:10px;text-transform:uppercase;letter-spacing:1.3px;margin-bottom:12px}.fact b{font-size:14px}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{background:var(--panel);border:1px solid var(--line);padding:28px;transition:.3s;position:relative;overflow:hidden}
+    .card:hover{transform:translateY(-5px);border-color:rgba(200,241,105,.45)}
+    .card-num{color:var(--accent);font-size:11px;letter-spacing:1px}
+    .card h3{font:700 20px Manrope,sans-serif;margin:18px 0 10px;letter-spacing:-.5px}
+    .card p{color:var(--muted);font-size:13px}
+    .tag-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .tag{font-size:10px;color:#d9ddcf;border:1px solid var(--line);padding:6px 9px;border-radius:2px}
+    .timeline{display:grid;gap:0}
+    .job{display:grid;grid-template-columns:190px 1fr;gap:40px;padding:30px 0;border-top:1px solid var(--line)}
+    .job-date{color:var(--accent);font-size:12px;font-weight:700}
+    .job h3{font:700 21px Manrope,sans-serif;letter-spacing:-.6px}
+    .job-company{color:var(--muted);font-size:13px;margin:5px 0 14px}
+    .job ul{padding-left:18px;color:#c1c3bb;font-size:13px;display:grid;gap:7px}
+    .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .skill{padding:18px;background:var(--panel);border:1px solid var(--line);font-size:13px;font-weight:600}
+    .skill span{display:block;color:var(--accent);font-size:10px;margin-bottom:10px;letter-spacing:1px}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .edu-card{padding:26px;background:var(--panel);border:1px solid var(--line)}
+    .edu-card h3{font:700 18px Manrope,sans-serif;margin:10px 0 6px}.edu-card p{color:var(--muted);font-size:13px}
+    .contact-box{padding:48px;background:var(--panel);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact-box h2{max-width:600px}.contact-box p{color:var(--muted);margin-top:14px;font-size:14px}
+    .contact-links{display:flex;flex-wrap:wrap;gap:9px;max-width:390px;justify-content:flex-end}
+    .contact-links .btn{padding:11px 14px;font-size:11px}
+    footer{padding:28px 0;color:var(--muted);font-size:11px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    .ar{display:none}
+    body.rtl{direction:rtl;font-family:"DM Sans",sans-serif}
+    body.rtl .eyebrow:before{display:none}body.rtl .eyebrow:after{content:"";width:26px;height:1px;background:var(--accent)}
+    body.rtl h1,body.rtl h2,body.rtl h3{letter-spacing:0}
+    body.rtl .job ul{padding-left:0;padding-right:18px}
+    body.rtl .job{grid-template-columns:1fr 190px}
+    body.rtl .job-date{grid-column:2;grid-row:1}
+    body.rtl .job-content{grid-column:1;grid-row:1}
+    body.rtl .contact-box{flex-direction:row-reverse}
+    @media(max-width:760px){
+      .wrap{width:min(100% - 34px,var(--max))}
+      .nav-inner{height:66px}.menu-btn{display:block}
+      .nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:#151713;padding:22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      .nav-links.open{display:flex}
+      .hero{padding:82px 0 65px}h1{letter-spacing:-3.5px}
+      .hero-meta{gap:25px;margin-top:48px}
+      section{padding:68px 0}.section-head{display:block}.section-intro{margin-top:18px}
+      .about-grid,.cards,.education{grid-template-columns:1fr;gap:14px}
+      .about-text{font-size:16px}.skill-grid{grid-template-columns:repeat(2,1fr)}
+      .job{grid-template-columns:1fr;gap:12px}.job-date{margin-bottom:2px}
+      body.rtl .job{grid-template-columns:1fr}body.rtl .job-date,body.rtl .job-content{grid-column:auto;grid-row:auto}
+      .contact-box{padding:28px;display:block}.contact-links{justify-content:flex-start;margin-top:24px}.contact-links .btn{margin-top:0}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
   </style>
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"Person",
-    "name":"Kareem Reda",
-    "alternateName":"كريم رضا",
-    "url":"https://YOUR-DOMAIN.example/",
-    "jobTitle":"Production Follow-up and Raw Fabric Warehouse Operations",
-    "knowsAbout":["Production Follow-up","Raw Fabric Warehouse Operations","Inventory Control","Microsoft Excel","ERP Systems","Data Analysis","Textile Manufacturing"],
-    "address":{"@type":"PostalAddress","addressLocality":"Ismailia","addressCountry":"EG"}
-  }
-  </script>
 </head>
 <body>
-<div class="pointerGlow" id="pointerGlow"></div>
-<header class="nav">
-  <div class="wrap navin">
-    <a class="brand" href="#home" aria-label="Kareem Reda home">KAREEM<span>.</span></a>
-    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-      <a href="#about" data-en="ABOUT" data-ar="نبذة">ABOUT</a><a href="#experience" data-en="EXPERIENCE" data-ar="الخبرة">EXPERIENCE</a><a href="#expertise" data-en="EXPERTISE" data-ar="المهارات">EXPERTISE</a><a href="#contact" data-en="CONTACT" data-ar="تواصل">CONTACT</a>
-    </nav>
-    <div class="navtools"><button class="pillbtn" id="langBtn" aria-label="Switch language">عربي</button><button class="pillbtn menu" id="menuBtn" aria-label="Open menu">☰</button></div>
-  </div>
-</header>
-<main>
-  <section class="hero" id="home">
-    <div class="wrap heroGrid">
-      <div class="reveal visible">
-        <div class="availability"><span class="dot"></span><span data-en="PERSONAL DIGITAL IDENTITY" data-ar="هويتي الرقمية الشخصية">PERSONAL DIGITAL IDENTITY</span></div>
-        <h1><span>KAREEM</span><br><span class="outline">REDA</span><span class="blue">.</span></h1>
-        <p class="intro" data-en="Connecting production operations, data and technology — with a practical mindset focused on building better systems and smarter workflows." data-ar="أربط بين عمليات الإنتاج والبيانات والتكنولوجيا، بعقلية عملية تركز على بناء أنظمة أفضل وسير عمل أكثر ذكاءً.">Connecting production operations, data and technology — with a practical mindset focused on building better systems and smarter workflows.</p>
-        <div class="heroActions"><a class="primary" href="#about" data-en="Explore my profile ↗" data-ar="اكتشف ملفي الشخصي ↗">Explore my profile ↗</a><a class="secondary" href="#contact" data-en="Get in touch" data-ar="تواصل معي">Get in touch</a></div>
-      </div>
-      <div class="orbital reveal delay2" aria-hidden="true"><div class="orb one"></div><div class="orb two"></div><div class="orb three"></div><div class="core">KR</div><div class="orbitLabel top">DATA / SYSTEMS / IDEAS</div><div class="orbitLabel bottom">BUILT WITH INTENTION · 2026</div></div>
-    </div>
-    <div class="wrap heroFoot"><span class="scroll" data-en="SCROLL TO EXPLORE" data-ar="مرر لاستكشاف الموقع">SCROLL TO EXPLORE</span><span class="right">ISMAILIA, EGYPT · 2026</span></div>
-  </section>
-
-  <section id="overview">
-    <div class="wrap">
-      <div class="sectionHead reveal"><div><div class="eyebrow" data-en="01 / OVERVIEW" data-ar="01 / نظرة عامة">01 / OVERVIEW</div><h2 data-en="A multidimensional<br>professional profile." data-ar="ملف مهني<br>متعدد الجوانب.">A multidimensional<br>professional profile.</h2></div><p data-en="A snapshot of the disciplines, systems and interests shaping my professional journey." data-ar="لمحة عن المجالات والأنظمة والاهتمامات التي تشكل رحلتي المهنية.">A snapshot of the disciplines, systems and interests shaping my professional journey.</p></div>
-      <div class="bento">
-        <article class="tile large reveal"><div class="tileNum">01 — PROFILE</div><div class="bigword">DATA<br><span>×</span> OPERATIONS</div><p data-en="Turning day-to-day operational information into clearer processes, useful reports and better decisions." data-ar="تحويل معلومات التشغيل اليومية إلى إجراءات أوضح وتقارير مفيدة وقرارات أفضل.">Turning day-to-day operational information into clearer processes, useful reports and better decisions.</p><div class="corner">PRACTICAL THINKING</div></article>
-        <article class="tile reveal delay1"><div class="tileIcon">▦</div><h3>Excel & Reporting</h3><p data-en="Structured data, analysis, tracking and operational reporting." data-ar="تنظيم البيانات والتحليل والمتابعة والتقارير التشغيلية.">Structured data, analysis, tracking and operational reporting.</p></article>
-        <article class="tile reveal delay2"><div class="tileIcon">⌘</div><h3>ERP Systems</h3><p data-en="Practical exposure to ERP workflows in textile operations." data-ar="خبرة عملية في تدفقات أنظمة ERP داخل عمليات النسيج.">Practical exposure to ERP workflows in textile operations.</p></article>
-        <article class="tile wide reveal delay1"><div class="tileNum">02 — WORKING INTERESTS</div><h3 data-en="Systems. Structure. Continuous improvement." data-ar="الأنظمة. التنظيم. التحسين المستمر.">Systems. Structure. Continuous improvement.</h3><p data-en="Interested in connecting planning, production, warehouse operations and digital tools into one coherent workflow." data-ar="اهتمام بربط التخطيط والإنتاج والمخازن والأدوات الرقمية ضمن سير عمل مترابط.">Interested in connecting planning, production, warehouse operations and digital tools into one coherent workflow.</p><div class="corner">PROCESS / PEOPLE / TECHNOLOGY</div></article>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">KAREEM<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+        <a href="#expertise" data-en="Expertise" data-ar="مجالات الخبرة">Expertise</a>
+        <a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a>
+        <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang" id="langToggle" type="button">العربية</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <section id="about">
-    <div class="wrap aboutGrid">
-      <div class="portrait reveal"><div class="portraitMark">KR.</div><div class="portraitHint">YOUR PORTRAIT GOES HERE</div></div>
-      <div class="aboutText reveal delay1"><div class="eyebrow" data-en="02 / ABOUT" data-ar="02 / نبذة عني">02 / ABOUT</div><h3 data-en="Curious by nature.<br>Practical by approach." data-ar="فضولي بطبيعتي.<br>عملي في أسلوبي.">Curious by nature.<br>Practical by approach.</h3><p data-en="I’m Kareem Reda, a professional with hands-on experience around textile production follow-up, raw fabric warehouse operations, inventory control and ERP-supported workflows. I enjoy organizing information, understanding how processes connect and using digital tools to make everyday work clearer and more efficient." data-ar="أنا كريم رضا، أمتلك خبرة عملية في متابعة إنتاج المنسوجات وعمليات مخازن الأقمشة الخام ومراقبة المخزون وسير العمل المدعوم بأنظمة ERP. أهتم بتنظيم المعلومات وفهم ترابط العمليات واستخدام الأدوات الرقمية لجعل العمل اليومي أكثر وضوحًا وكفاءة.">I’m Kareem Reda, a professional with hands-on experience around textile production follow-up, raw fabric warehouse operations, inventory control and ERP-supported workflows. I enjoy organizing information, understanding how processes connect and using digital tools to make everyday work clearer and more efficient.</p>
-        <div class="facts"><div class="fact"><b data-en="Based in" data-ar="الموقع">Based in</b><span>Ismailia, Egypt</span></div><div class="fact"><b data-en="Focus" data-ar="مجالات التركيز">Focus</b><span>Operations · Data · Systems</span></div><div class="fact"><b data-en="Approach" data-ar="أسلوب العمل">Approach</b><span data-en="Learn · Build · Improve" data-ar="تعلّم · ابنِ · طوّر">Learn · Build · Improve</span></div><div class="fact"><b data-en="Languages" data-ar="اللغات">Languages</b><span>Arabic · English</span></div></div>
+  <main>
+    <section class="hero" id="home" style="border:0">
+      <div class="wrap">
+        <div class="eyebrow" data-en="Professional portfolio · Ismailia, Egypt" data-ar="الملف المهني · الإسماعيلية، مصر">Professional portfolio · Ismailia, Egypt</div>
+        <h1 data-en="Turning daily operations into <em>better systems.</em>" data-ar="أحوّل العمليات اليومية إلى <em>أنظمة أفضل.</em>">Turning daily operations into <em>better systems.</em></h1>
+        <p class="hero-copy" data-en="I'm Kareem Reda — a textile operations professional focused on production follow-up, planning coordination, raw fabric warehouse operations, inventory control and practical data reporting." data-ar="أنا كريم رضا — متخصص في عمليات صناعة النسيج، أركز على متابعة الإنتاج وتنسيق التخطيط وتشغيل مخازن القماش الخام ومراقبة المخزون وإعداد التقارير العملية بالبيانات.">I'm Kareem Reda — a textile operations professional focused on production follow-up, planning coordination, raw fabric warehouse operations, inventory control and practical data reporting.</p>
+        <div class="hero-bottom">
+          <a class="btn btn-primary" href="#experience" data-en="Explore my experience ↘" data-ar="استكشف خبراتي ↙">Explore my experience ↘</a>
+          <a class="btn btn-ghost" href="#contact" data-en="Get in touch" data-ar="تواصل معي">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-label" data-en="Based in" data-ar="الموقع">Based in</span><span class="meta-value" data-en="Ismailia, Egypt" data-ar="الإسماعيلية، مصر">Ismailia, Egypt</span></div>
+          <div><span class="meta-label" data-en="Focus" data-ar="التخصص">Focus</span><span class="meta-value" data-en="Textile Operations & Data" data-ar="عمليات النسيج والبيانات">Textile Operations & Data</span></div>
+          <div><span class="meta-label" data-en="Core tools" data-ar="الأدوات الأساسية">Core tools</span><span class="meta-value">Excel · ERP · TexTREME</span></div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="experience">
-    <div class="wrap">
-      <div class="sectionHead reveal"><div><div class="eyebrow" data-en="03 / EXPERIENCE" data-ar="03 / الخبرة المهنية">03 / EXPERIENCE</div><h2 data-en="Experience in motion." data-ar="خبرة تتطور باستمرار.">Experience in motion.</h2></div><p data-en="A concise view of hands-on roles and the operational knowledge developed along the way." data-ar="نظرة مختصرة على الأدوار العملية والمعرفة التشغيلية المكتسبة خلال الرحلة.">A concise view of hands-on roles and the operational knowledge developed along the way.</p></div>
-      <div class="timeline">
-        <article class="job reveal"><div class="jobDate">2026 — PRESENT</div><div><h3>Planning & Warehouse Operations</h3><div class="company">EROGLU TEXTILE</div><p data-en="Supporting raw fabric warehouse operations, inventory movement, production follow-up and coordination across textile workflows. Working with ERP tools and Excel-based operational records." data-ar="دعم عمليات مخازن الأقمشة الخام وحركة المخزون ومتابعة الإنتاج والتنسيق بين تدفقات العمل داخل قسم النسيج، باستخدام أدوات ERP وسجلات تشغيلية عبر Excel.">Supporting raw fabric warehouse operations, inventory movement, production follow-up and coordination across textile workflows. Working with ERP tools and Excel-based operational records.</p></div><div class="jobTag">TEXTILE OPERATIONS</div></article>
-        <article class="job reveal"><div class="jobDate">JUL 2025 — JAN 2026</div><div><h3>Textile Operations & Data Follow-up</h3><div class="company">JADE TEXTILE</div><p data-en="Worked across yarn and circular knitting operations, following machine quantities and production orders, entering production data, supporting ERP updates and preparing Excel reports." data-ar="العمل في مناطق الغزل والتريكو الدائري، ومتابعة كميات الماكينات وأوامر الإنتاج وإدخال بيانات الإنتاج ودعم تحديثات ERP وإعداد تقارير Excel.">Worked across yarn and circular knitting operations, following machine quantities and production orders, entering production data, supporting ERP updates and preparing Excel reports.</p></div><div class="jobTag">PRODUCTION DATA</div></article>
+    <section id="about">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div><div class="section-index">01 / ABOUT</div><h2 data-en="A practical mindset.<br>Data-driven work." data-ar="عقلية عملية.<br>عمل قائم على البيانات.">A practical mindset.<br>Data-driven work.</h2></div>
+          <p class="section-intro" data-en="I work where production activity, warehouse movement and operational information meet." data-ar="أعمل عند نقطة التقاء الإنتاج وحركة المخازن والمعلومات التشغيلية.">I work where production activity, warehouse movement and operational information meet.</p>
+        </div>
+        <div class="about-grid">
+          <p class="about-text" data-en="My experience combines hands-on textile operations with <strong>Excel-based reporting, ERP follow-up and workflow coordination</strong>. I enjoy organizing information, improving day-to-day processes and helping teams work with clearer, more reliable data. My background includes circular knitting operations, production data entry and raw fabric warehouse processes." data-ar="تجمع خبرتي بين العمل العملي في صناعة النسيج و<strong>إعداد التقارير باستخدام Excel ومتابعة أنظمة ERP وتنسيق سير العمل</strong>. أهتم بتنظيم المعلومات وتحسين العمليات اليومية ومساعدة الفرق على العمل ببيانات أوضح وأكثر دقة. تشمل خلفيتي تشغيل ماكينات التريكو الدائري ومتابعة بيانات الإنتاج وعمليات مخازن القماش الخام.">My experience combines hands-on textile operations with <strong>Excel-based reporting, ERP follow-up and workflow coordination</strong>. I enjoy organizing information, improving day-to-day processes and helping teams work with clearer, more reliable data. My background includes circular knitting operations, production data entry and raw fabric warehouse processes.</p>
+          <div class="facts">
+            <div class="fact"><small data-en="Professional direction" data-ar="المسار المهني">Professional direction</small><b data-en="Planning & Operations" data-ar="التخطيط والعمليات">Planning & Operations</b></div>
+            <div class="fact"><small data-en="Industry" data-ar="المجال">Industry</small><b data-en="Textile Manufacturing" data-ar="صناعة النسيج">Textile Manufacturing</b></div>
+            <div class="fact"><small data-en="Reporting" data-ar="التقارير">Reporting</small><b data-en="Advanced Excel" data-ar="Excel متقدم">Advanced Excel</b></div>
+            <div class="fact"><small data-en="Systems" data-ar="الأنظمة">Systems</small><b>Jade ERP · TexTREME</b></div>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="expertise">
-    <div class="wrap">
-      <div class="sectionHead reveal"><div><div class="eyebrow" data-en="04 / EXPERTISE" data-ar="04 / المهارات">04 / EXPERTISE</div><h2 data-en="Tools I work with.<br>Areas I explore." data-ar="أدوات أعمل بها.<br>ومجالات أستكشفها.">Tools I work with.<br>Areas I explore.</h2></div><p data-en="A practical toolkit built through hands-on work, independent learning and continuous experimentation." data-ar="مجموعة أدوات عملية تطورت من خلال العمل والتعلم الذاتي والتجربة المستمرة.">A practical toolkit built through hands-on work, independent learning and continuous experimentation.</p></div>
-      <div class="skillGrid">
-        <div class="skill reveal"><small>01 / DATA</small><h3>Advanced Microsoft Excel</h3></div><div class="skill reveal delay1"><small>02 / SYSTEMS</small><h3>Jade ERP · TexTREME</h3></div><div class="skill reveal delay2"><small>03 / OPERATIONS</small><h3>Inventory Control</h3></div><div class="skill reveal delay3"><small>04 / TEXTILE</small><h3>Circular Knitting</h3></div>
-        <div class="skill reveal"><small>05 / ANALYSIS</small><h3>Data Analysis & Reporting</h3></div><div class="skill reveal delay1"><small>06 / PLANNING</small><h3>Production Follow-up</h3></div><div class="skill reveal delay2"><small>07 / DIGITAL</small><h3>AI Tools</h3></div><div class="skill reveal delay3"><small>08 / LEARNING</small><h3>Python · Web Basics</h3></div>
+    <section id="expertise">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div><div class="section-index">02 / EXPERTISE</div><h2 data-en="What I work on." data-ar="مجالات عملي.">What I work on.</h2></div>
+          <p class="section-intro" data-en="A combination of operational knowledge, organized data and continuous process improvement." data-ar="مزيج من المعرفة التشغيلية وتنظيم البيانات والتحسين المستمر للعمليات.">A combination of operational knowledge, organized data and continuous process improvement.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><span class="card-num">01 — OPERATIONS</span><h3 data-en="Production Follow-up" data-ar="متابعة الإنتاج">Production Follow-up</h3><p data-en="Following production activity, coordinating information between teams and supporting daily operational visibility." data-ar="متابعة نشاط الإنتاج وتنسيق المعلومات بين الفرق ودعم وضوح العمليات اليومية.">Following production activity, coordinating information between teams and supporting daily operational visibility.</p><div class="tag-list"><span class="tag">Production Data</span><span class="tag">Coordination</span><span class="tag">Follow-up</span></div></article>
+          <article class="card"><span class="card-num">02 — INVENTORY</span><h3 data-en="Raw Fabric Warehouse" data-ar="مخازن القماش الخام">Raw Fabric Warehouse</h3><p data-en="Receiving, storing, identifying and issuing fabric rolls while maintaining organized stock information and traceability." data-ar="استلام وتخزين وتعريف وصرف لفات القماش مع الحفاظ على تنظيم بيانات المخزون وإمكانية التتبع.">Receiving, storing, identifying and issuing fabric rolls while maintaining organized stock information and traceability.</p><div class="tag-list"><span class="tag">Stock Control</span><span class="tag">Fabric Rolls</span><span class="tag">Issuing</span></div></article>
+          <article class="card"><span class="card-num">03 — DATA</span><h3 data-en="Excel Reporting & Analysis" data-ar="تقارير وتحليل Excel">Excel Reporting & Analysis</h3><p data-en="Building practical reports, organizing shared workbooks and using formulas and Pivot Tables to turn records into useful information." data-ar="إعداد تقارير عملية وتنظيم ملفات العمل المشتركة واستخدام المعادلات والجداول المحورية لتحويل السجلات إلى معلومات مفيدة.">Building practical reports, organizing shared workbooks and using formulas and Pivot Tables to turn records into useful information.</p><div class="tag-list"><span class="tag">XLOOKUP</span><span class="tag">SUMIFS</span><span class="tag">Pivot Tables</span></div></article>
+          <article class="card"><span class="card-num">04 — SYSTEMS</span><h3 data-en="ERP & Workflow Systems" data-ar="أنظمة ERP وسير العمل">ERP & Workflow Systems</h3><p data-en="Practical use of textile ERP environments and an interest in clearer digital workflows, barcode processes and warehouse management systems." data-ar="استخدام عملي لبيئات ERP الخاصة بالنسيج والاهتمام بتطوير مسارات العمل الرقمية والباركود وأنظمة إدارة المخازن.">Practical use of textile ERP environments and an interest in clearer digital workflows, barcode processes and warehouse management systems.</p><div class="tag-list"><span class="tag">Jade ERP</span><span class="tag">TexTREME</span><span class="tag">WMS Concepts</span></div></article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section>
-    <div class="wrap"><div class="statement reveal"><div class="eyebrow" data-en="A PERSONAL PRINCIPLE" data-ar="مبدأ شخصي">A PERSONAL PRINCIPLE</div><h2 data-en="Good systems make good work visible. Better systems make good work repeatable." data-ar="الأنظمة الجيدة تُظهر جودة العمل. والأنظمة الأفضل تجعل الجودة قابلة للتكرار.">Good systems make good work visible. Better systems make good work repeatable.</h2><p>KAREEM REDA / KEEP BUILDING</p></div></div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap contactGrid">
-      <div class="reveal"><div class="eyebrow" data-en="05 / CONTACT" data-ar="05 / التواصل">05 / CONTACT</div><h2 data-en="Let's connect<br>& build forward." data-ar="لنتواصل<br>ونبني ما هو قادم.">Let's connect<br>& build forward.</h2><p data-en="For professional opportunities, collaboration or a meaningful conversation, you can reach me through the channels below." data-ar="للفرص المهنية أو التعاون أو محادثة هادفة، يمكنك التواصل معي عبر القنوات التالية.">For professional opportunities, collaboration or a meaningful conversation, you can reach me through the channels below.</p></div>
-      <div class="contactLinks reveal delay1">
-        <a class="contactLink" href="mailto:YOUR-EMAIL@example.com"><span>Email</span><span>↗</span></a>
-        <a class="contactLink" href="https://www.linkedin.com/" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>
-        <a class="contactLink" href="https://www.facebook.com/" target="_blank" rel="noopener"><span>Facebook</span><span>↗</span></a>
-        <a class="contactLink" href="https://www.youtube.com/" target="_blank" rel="noopener"><span>YouTube</span><span>↗</span></a>
+    <section id="experience">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div><div class="section-index">03 / EXPERIENCE</div><h2 data-en="Experience in action." data-ar="الخبرة على أرض الواقع.">Experience in action.</h2></div>
+          <p class="section-intro" data-en="Hands-on roles across textile production, operational data and warehouse activity." data-ar="خبرة عملية في إنتاج النسيج والبيانات التشغيلية وأنشطة المخازن.">Hands-on roles across textile production, operational data and warehouse activity.</p>
+        </div>
+        <div class="timeline">
+          <article class="job">
+            <div class="job-date" data-en="2026 — Present" data-ar="2026 — حتى الآن">2026 — Present</div>
+            <div class="job-content"><h3 data-en="Knitting Planning Specialist / Raw Fabric Warehouse Operations" data-ar="أخصائي تخطيط تريكو / عمليات مخزن القماش الخام">Knitting Planning Specialist / Raw Fabric Warehouse Operations</h3><div class="job-company">EROGLU · Textile Manufacturing</div><ul>
+              <li data-en="Support production follow-up and coordination across knitting, planning and raw fabric warehouse activities." data-ar="دعم متابعة الإنتاج والتنسيق بين أقسام التريكو والتخطيط ومخزن القماش الخام.">Support production follow-up and coordination across knitting, planning and raw fabric warehouse activities.</li>
+              <li data-en="Handle raw fabric roll receiving, storage records and issuing processes for downstream production requirements." data-ar="تنفيذ عمليات استلام لفات القماش الخام وتسجيل التخزين والصرف وفق احتياجات مراحل الإنتاج التالية.">Handle raw fabric roll receiving, storage records and issuing processes for downstream production requirements.</li>
+              <li data-en="Maintain and organize operational records and Excel-based stock information to support daily decisions." data-ar="الحفاظ على السجلات التشغيلية وتنظيم بيانات المخزون باستخدام Excel لدعم القرارات اليومية.">Maintain and organize operational records and Excel-based stock information to support daily decisions.</li>
+              <li data-en="Use textile system workflows, including practical exposure to TexTREME, and identify opportunities for better traceability." data-ar="استخدام مسارات العمل في أنظمة النسيج، بما في ذلك الخبرة العملية مع TexTREME، وتحديد فرص تحسين التتبع.">Use textile system workflows, including practical exposure to TexTREME, and identify opportunities for better traceability.</li>
+            </ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Jul 2025 — Jan 2026</div>
+            <div class="job-content"><h3 data-en="Textile Production & Data Follow-up" data-ar="متابعة إنتاج وبيانات النسيج">Textile Production & Data Follow-up</h3><div class="job-company">Jade Textile</div><ul>
+              <li data-en="Followed machine quantities, production orders and daily operational updates." data-ar="متابعة كميات الماكينات وأوامر الإنتاج والتحديثات التشغيلية اليومية.">Followed machine quantities, production orders and daily operational updates.</li>
+              <li data-en="Worked with Jade ERP and Excel to record production information and prepare reports." data-ar="استخدام Jade ERP وExcel لتسجيل معلومات الإنتاج وإعداد التقارير.">Worked with Jade ERP and Excel to record production information and prepare reports.</li>
+              <li data-en="Supported calculations, data organization and production status follow-up." data-ar="دعم الحسابات وتنظيم البيانات ومتابعة حالة الإنتاج.">Supported calculations, data organization and production status follow-up.</li>
+            </ul></div>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap footerin"><span>© <span id="year">2026</span> KAREEM REDA. ALL RIGHTS RESERVED.</span><span>DESIGNED WITH INTENTION · ISMAILIA, EGYPT</span></div></footer>
-<script>
-  const $ = (s, r=document) => r.querySelector(s);
-  const $$ = (s, r=document) => [...r.querySelectorAll(s)];
-  const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}), {threshold:.12});
-  $$('.reveal:not(.visible)').forEach(el=>revealObserver.observe(el));
-  const glow=$('#pointerGlow');
-  window.addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
-  $('#year').textContent=new Date().getFullYear();
-  $('#menuBtn').addEventListener('click',()=>$('#navlinks').classList.toggle('open'));
-  $$('#navlinks a').forEach(a=>a.addEventListener('click',()=>$('#navlinks').classList.remove('open')));
-  let lang='en';
-  $('#langBtn').addEventListener('click',()=>{
-    lang=lang==='en'?'ar':'en';
-    document.documentElement.lang=lang;
-    document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-    $$('[data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});
-    $('#langBtn').textContent=lang==='en'?'عربي':'English';
-  });
-  // Smooth section navigation and subtle active-link state
-  const sections=$$('main section[id]');
-  const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
-    if(entry.isIntersecting){$$('.navlinks a').forEach(a=>a.style.color=a.getAttribute('href')==='#'+entry.target.id?'#fff':'');}
-  }),{rootMargin:'-35% 0px -55% 0px'});
-  sections.forEach(s=>navObserver.observe(s));
-</script>
+    </section>
+
+    <section id="skills">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div><div class="section-index">04 / SKILLS</div><h2 data-en="Tools & capabilities." data-ar="الأدوات والمهارات.">Tools & capabilities.</h2></div>
+          <p class="section-intro" data-en="Practical tools I use to organize information and support textile operations." data-ar="أدوات عملية أستخدمها لتنظيم المعلومات ودعم عمليات النسيج.">Practical tools I use to organize information and support textile operations.</p>
+        </div>
+        <div class="skill-grid">
+          <div class="skill"><span>01 / DATA</span>Microsoft Excel</div>
+          <div class="skill"><span>02 / FORMULAS</span>XLOOKUP · VLOOKUP</div>
+          <div class="skill"><span>03 / ANALYSIS</span>Pivot Tables · SUMIFS</div>
+          <div class="skill"><span>04 / SYSTEMS</span>Jade ERP</div>
+          <div class="skill"><span>05 / TEXTILE</span>TexTREME</div>
+          <div class="skill"><span>06 / OPERATIONS</span>Inventory Control</div>
+          <div class="skill"><span>07 / PRODUCTION</span>Production Follow-up</div>
+          <div class="skill"><span>08 / DIGITAL</span>Basic Python · AI Tools</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div><div class="section-index">05 / EDUCATION</div><h2 data-en="Education & learning." data-ar="التعليم والتعلّم.">Education & learning.</h2></div>
+          <p class="section-intro" data-en="A technical foundation strengthened through practical work and continuous self-learning." data-ar="أساس فني تدعمه الخبرة العملية والتعلم الذاتي المستمر.">A technical foundation strengthened through practical work and continuous self-learning.</p>
+        </div>
+        <div class="education">
+          <div class="edu-card"><span class="section-index">2019 — 2022</span><h3 data-en="Industrial Diploma" data-ar="دبلوم صناعي">Industrial Diploma</h3><p data-en="Electrical Installations & Equipment · Three-year technical education" data-ar="تركيبات ومعدات كهربائية · تعليم فني لمدة ثلاث سنوات">Electrical Installations & Equipment · Three-year technical education</p></div>
+          <div class="edu-card"><span class="section-index">CONTINUOUS LEARNING</span><h3 data-en="Self-directed Digital Learning" data-ar="التعلم الرقمي الذاتي">Self-directed Digital Learning</h3><p data-en="Developing practical knowledge in data handling, Excel, ERP workflows, basic Python and digital tools through online learning." data-ar="تطوير المعرفة العملية في التعامل مع البيانات وExcel ومسارات ERP وأساسيات Python والأدوات الرقمية من خلال التعلم عبر الإنترنت.">Developing practical knowledge in data handling, Excel, ERP workflows, basic Python and digital tools through online learning.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap reveal">
+        <div class="contact-box">
+          <div><div class="section-index">06 / CONTACT</div><h2 data-en="Let's build something that works better." data-ar="لنبنِ معاً شيئاً يعمل بصورة أفضل.">Let's build something that works better.</h2><p data-en="Open to professional opportunities, collaboration and conversations around textile operations, planning support and data workflows." data-ar="منفتح على الفرص المهنية والتعاون والنقاشات المتعلقة بعمليات النسيج ودعم التخطيط ومسارات البيانات.">Open to professional opportunities, collaboration and conversations around textile operations, planning support and data workflows.</p></div>
+          <div class="contact-links">
+            <a class="btn btn-primary" href="https://www.youtube.com/@Kemo_Reda" target="_blank" rel="noopener">YouTube ↗</a>
+            <a class="btn btn-ghost" href="https://www.facebook.com/kareem.reda.927217" target="_blank" rel="noopener">Facebook ↗</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/kareem_redda" target="_blank" rel="noopener">Instagram ↗</a>
+            <a class="btn btn-ghost" href="http://www.linkedin.com/in/kareem-reda-116b47405" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/kareemredanm20-source" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Kareem Reda. All rights reserved.</span><span data-en="Built with clarity, curiosity and continuous improvement." data-ar="بُني بوضوح وفضول وسعي مستمر للتطوير.">Built with clarity, curiosity and continuous improvement.</span></div></footer>
+
+  <script>
+    const langToggle = document.getElementById('langToggle');
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    let currentLang = 'en';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.body.classList.toggle('rtl', lang === 'ar');
+      document.querySelectorAll('[data-en]').forEach(el => {
+        const value = el.getAttribute(`data-${lang}`);
+        if (value !== null) el.innerHTML = value;
+      });
+      langToggle.textContent = lang === 'en' ? 'العربية' : 'English';
+    }
+
+    langToggle.addEventListener('click', () => setLanguage(currentLang === 'en' ? 'ar' : 'en'));
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
